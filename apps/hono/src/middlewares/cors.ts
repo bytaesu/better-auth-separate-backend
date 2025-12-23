@@ -1,8 +1,8 @@
+import { SITE_URL } from "@/lib/constants";
 import { cors } from "hono/cors";
-import { TRUSTED_ORIGINS } from "@/lib/constants";
 
 export const corsMiddleware = cors({
-  origin: TRUSTED_ORIGINS,
+  origin: [SITE_URL],
   allowMethods: ["POST", "GET", "OPTIONS"],
   exposeHeaders: ["Content-Length", "X-Retry-After"],
   credentials: true,

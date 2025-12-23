@@ -3,7 +3,6 @@ import {
   BETTER_AUTH_BASE_PATH,
   BETTER_AUTH_SECRET,
   BETTER_AUTH_URL,
-  TRUSTED_ORIGINS,
 } from "./constants";
 
 export const auth = betterAuth({
@@ -11,7 +10,7 @@ export const auth = betterAuth({
   baseURL: BETTER_AUTH_URL,
   secret: BETTER_AUTH_SECRET,
   basePath: BETTER_AUTH_BASE_PATH,
-  trustedOrigins: TRUSTED_ORIGINS,
+  trustedOrigins: ["http://localhost:3000"],
 
   socialProviders: {
     github: {
