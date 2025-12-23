@@ -8,8 +8,8 @@
     "lint": "eslint . --max-warnings 0"
   },
   "dependencies": {
-    "better-auth": "1.4.0-beta.25",
-    "hono": "^4.10.6"
+    "better-auth": "catalog:",
+    "hono": "^4.11.1"
   },
   "devDependencies": {
     "@workspace/eslint-config": "workspace:*",
